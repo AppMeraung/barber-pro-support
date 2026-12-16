@@ -6,20 +6,21 @@
   <style>body{max-width:780px;margin:0 auto;padding:48px 24px;background:#faf8f5;color:#1e1b18;font:16px/1.7 system-ui,-apple-system,sans-serif}h1,h2{line-height:1.2}a{color:#6e4a30;font-weight:700}.card{background:#fff;border:1px solid #e9e3dc;border-radius:22px;padding:28px;margin:22px 0}</style>
 </head><body><a href="index.html">← Barber PRO</a>
 <h1>Dasar Privasi Barber PRO</h1>
-<p>Dikemas kini: 30 Oktober 2026</p>
-<div class="card"><h2>Dua mod aplikasi</h2>
-<p><strong>Mod demo:</strong> Akaun contoh, tempahan dan ganjaran disimpan sementara dalam memori aplikasi; tiada pengesahan SMS atau tempahan ke kedai sebenar.</p>
-<p><strong>Mod online (apabila diaktifkan):</strong> Nama, nombor telefon, profil akaun, maklumat kedai, pekerja, servis, tempahan dan notifikasi diproses oleh pelayan Supabase untuk operasi tempahan sebenar. Mod ini belum tersedia secara umum semasa dasar ini dikemas kini.</p></div>
+<p>Dikemas kini pada 16 Disember 2026</p>
+<div class="card"><h2>Mod aplikasi</h2>
+<p><strong>Demo.</strong> Aplikasi menyimpan akaun contoh, tempahan dan ganjaran buat sementara dalam memori. Tempahan demo tidak dihantar ke kedai sebenar.</p>
+<p><strong>Tempahan dalam talian.</strong> Apabila mod ini diaktifkan, pelayan mengurus akaun, kedai, pekerja, servis, tempahan dan notifikasi. Konfigurasi ini menggunakan API di Vercel dan pangkalan data PostgreSQL di Neon.</p>
+<p><strong>Ujian setempat.</strong> Versi ujian menggunakan akaun contoh dalam emulator Firebase Authentication. Cloudflare Workers, D1 untuk rekod dan R2 untuk fail dijalankan secara setempat. Ujian ini tidak menghantar notifikasi ke telefon sebenar.</p></div>
 <h2>Maklumat yang dikumpulkan</h2>
-<p>Dalam mod online, kami menggunakan nama dan nombor telefon untuk mengesahkan akaun dengan kod OTP. Tempahan mengandungi kedai, barber, servis, masa, status dan harga. Pemilik kedai boleh memasukkan nama, alamat, telefon, koordinat lokasi, butiran pekerja dan senarai harga servis.</p>
+<p>Akaun dalam talian menggunakan nama pengguna, e-mel dan kata laluan. Nombor telefon boleh digunakan untuk log masuk apabila pilihan ini tersedia. Kod tetapan semula kata laluan dihantar ke e-mel akaun. Tempahan mengandungi kedai, barber, servis, masa, status dan harga. Pemilik boleh memasukkan nama kedai, alamat, telefon, koordinat premis, butiran pekerja dan harga servis.</p>
 <h2>Lokasi GPS</h2>
 <p>Lokasi peranti diminta hanya jika anda menekan fungsi lokasi. Lokasi pelanggan digunakan untuk menyusun kedai berdekatan dan tidak disimpan dalam rekod tempahan. Pemilik boleh memilih untuk menyimpan koordinat kedai supaya pelanggan dapat mencari premis dengan lebih mudah.</p>
 <h2>Penggunaan data dan perkongsian</h2>
-<p>Data digunakan untuk akaun, pengesahan OTP, mengurus dan mengesahkan tempahan, menyampaikan notifikasi dalam aplikasi serta menyediakan operasi kedai. Penyedia teknologi yang memproses data bagi pihak platform termasuk Supabase dan penyedia SMS yang dikonfigurasikan. Data tempahan hanya dipaparkan kepada pelanggan berkaitan dan pemilik kedai berkaitan melalui kawalan akses. Maklumat peribadi tidak dijual.</p>
+<p>Data digunakan untuk mengesahkan identiti, mengurus tempahan serta memaparkan notifikasi dalam aplikasi. Pelanggan dan pihak kedai boleh mengakses tempahan mengikut peranan masing-masing. Apabila penghantaran e-mel diaktifkan, Gmail menghantar kod tetapan semula kata laluan ke alamat e-mel akaun. Maklumat peribadi tidak dijual.</p>
 <h2>Tempoh simpanan dan keselamatan</h2>
-<p>Data mod demo dipadam apabila sesi tamat atau aplikasi ditetapkan semula. Dalam mod online, data akaun dan tempahan disimpan sehingga pengguna memadam akaun atau sehingga tempoh pengekalan yang diperlukan untuk operasi dan keperluan undang-undang. Akses rekod dalam pangkalan data dilindungi menggunakan dasar Row Level Security.</p>
+<p>Data demo dipadam apabila sesi tamat atau aplikasi ditetapkan semula. Bagi tempahan dalam talian, data akaun dan tempahan disimpan sehingga pengguna memadam akaun atau sepanjang tempoh pengekalan yang diperlukan untuk operasi dan keperluan undang-undang. Pelayan menyemak sesi pengguna dan hak akses kepada rekod.</p>
 <h2>Pemadaman akaun</h2>
-<p>Dalam mod online, pengguna boleh pergi ke Profil atau Tetapan Kedai dan pilih <strong>Padam Akaun dan Data</strong>. Tindakan tersebut memadam akaun, tempahan dan data kedai berkaitan daripada pangkalan data aplikasi. Lihat <a href="delete-account.html">panduan pemadaman akaun</a>. Jika aplikasi tidak dapat diakses, buat permintaan bantuan tanpa menghantar data sensitif secara awam.</p>
+<p>Pelanggan boleh memilih <strong>Padam Akaun dan Data</strong> dalam Profil. Pemilik boleh memilih <strong>Padam Akaun dan Kedai</strong> dalam Tetapan Kedai. Baca <a href="delete-account.html">panduan pemadaman akaun</a> untuk mengetahui data yang terlibat dan cara mendapatkan bantuan.</p>
 <h2>Kanak-kanak dan perubahan</h2>
 <p>Aplikasi tidak direka khusus untuk kanak-kanak. Dasar ini boleh dikemas kini apabila fungsi pembayaran atau push notification diaktifkan.</p>
 <h2>Hubungi sokongan</h2>
